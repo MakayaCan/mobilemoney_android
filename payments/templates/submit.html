@@ -1,0 +1,8 @@
+<h2>EcoCash Payment Test</h2>
+
+<form method="post">
+  {% csrf_token %}
+  <input name="amount" placeholder="Amount" required><br><br>
+  <input name="approval_code" placeholder="Approval Code" required><br><br>
+  <button type="submit">Submit</button>
+</form>
